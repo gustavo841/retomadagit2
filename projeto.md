@@ -1,4 +1,5 @@
-	Em uma manhã escura com uma chuva calma, o vento soa forte pelos becos fazendo o famoso assobio do vento. Três pessoas dormem pacificamente até que uma luz no céu os acorda, a luz se divide e vai para cada um dos quartos e ambos cada um dos 3 levando-os para outro mundo. Lucas, Sara e Júlia são levados para outro mundo, ambos aparecem em uma catedral majestosa com vários detalhes provavelmente feito em outro puro, um sacerdote se aproxima e diz:
+pão
+Em uma manhã escura com uma chuva calma, o vento soa forte pelos becos fazendo o famoso assobio do vento. Três pessoas dormem pacificamente até que uma luz no céu os acorda, a luz se divide e vai para cada um dos quartos e ambos cada um dos 3 levando-os para outro mundo. Lucas, Sara e Júlia são levados para outro mundo, ambos aparecem em uma catedral majestosa com vários detalhes provavelmente feito em outro puro, um sacerdote se aproxima e diz:
 - Vocês são os novos heróis que vão enfrentar o mal?
 -  Onde caralhos a gente esta e que porra de ser heroi é essa? - diz Lucas com uma voz autoritaria.
 - Vocês estão na catedral da cidade de Aurora e foram convocados através de magia para salvar nosso mundo do mal…
